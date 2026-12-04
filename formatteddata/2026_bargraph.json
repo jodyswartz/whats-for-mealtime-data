@@ -15,14 +15,14 @@
     ],
     "datasets": [
         {
-            "label": "ruccola",
+            "label": "dandelion leaves",
             "data": [
+                0,
+                0,
+                0,
+                0,
                 1,
-                0,
-                0,
-                0,
-                0,
-                0,
+                1,
                 0,
                 0,
                 0,
@@ -35,14 +35,14 @@
             "borderWidth": 1
         },
         {
-            "label": "zorba worms",
+            "label": "ruccola",
             "data": [
-                17,
+                1,
+                1,
+                1,
+                2,
                 0,
-                0,
-                0,
-                0,
-                0,
+                1,
                 0,
                 0,
                 0,
@@ -52,6 +52,46 @@
             ],
             "backgroundColor": "#BEE5B0",
             "borderColor": "rgba(54, 162, 235, 1)",
+            "borderWidth": 1
+        },
+        {
+            "label": "water",
+            "data": [
+                0,
+                0,
+                0,
+                2,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "backgroundColor": "#D123B3",
+            "borderColor": "rgba(255, 206, 86, 1)",
+            "borderWidth": 1
+        },
+        {
+            "label": "zorba worms",
+            "data": [
+                17,
+                8,
+                4,
+                24,
+                15,
+                44,
+                25,
+                20,
+                34,
+                12,
+                24,
+                0
+            ],
+            "backgroundColor": "#F7E018",
+            "borderColor": "rgba(75, 192, 192, 1)",
             "borderWidth": 1
         }
     ]
